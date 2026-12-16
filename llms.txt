@@ -1,0 +1,13 @@
+# Zanebot
+
+> Zanebot is a free Android app paired with a WhatsApp and Telegram bot. Users download the signed APK directly from this site (no Play Store needed) and pair it with the bot to unlock bot-powered tools and rewards.
+
+## Key facts
+- App name: Zanebot
+- Platform: Android (APK, direct install)
+- Price: Free to download; a Pro plan (tied to the user's phone number) unlocks extra in-app tools
+- Download: the Download button on this page always resolves to the latest signed release
+- Official site: https://handloom.online/
+
+## Pages
+- [Homepage](https://handloom.online/): download link, features, install steps, FAQ
