@@ -38,4 +38,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://handloom.online/sitemap.xml
+Sitemap: https://zanebot.online/sitemap.xml

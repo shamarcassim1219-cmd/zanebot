@@ -7,7 +7,7 @@
 - Platform: Android (APK, direct install)
 - Price: Free to download; a Pro plan (tied to the user's phone number) unlocks extra in-app tools
 - Download: the Download button on this page always resolves to the latest signed release
-- Official site: https://handloom.online/
+- Official site: https://zanebot.online/
 
 ## Pages
-- [Homepage](https://handloom.online/): download link, features, install steps, FAQ
+- [Homepage](https://zanebot.online/): download link, features, install steps, FAQ
