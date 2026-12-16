@@ -1,6 +1,6 @@
 # Zanebot
 
-> Zanebot is a free Android app paired with a WhatsApp and Telegram bot. Users download the signed APK directly from this site (no Play Store needed) and pair it with the bot to unlock bot-powered tools and rewards.
+> Zanebot is a free Android app powered by its own built-in bot. Users download the signed APK directly from this site (no Play Store needed) and pair their number to unlock bot-powered tools and rewards.
 
 ## Key facts
 - App name: Zanebot
