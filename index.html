@@ -221,6 +221,12 @@
   .faq summary .q .ic{color:var(--green)}
   .btn:focus-visible,.faq summary:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
 
+  .topbar{justify-content:space-between;flex-wrap:wrap;gap:12px}
+  .topbar nav.links{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;font-weight:600}
+  .topbar nav.links a{text-decoration:none;color:var(--sub)}
+  .topbar nav.links a:hover{color:var(--green)}
+
+
   @media (max-width:760px){
     .hero{grid-template-columns:1fr; gap:36px; text-align:left}
     .hero h1{font-size:2.3rem}
@@ -233,9 +239,10 @@
 </head>
 <body>
 
-<nav class="topbar">
+<div class="topbar">
   <a class="wordmark" href="/" aria-label="Zanebot home"><img src="/icon-192.png" alt="Zanebot logo" width="30" height="30">Zanebot</a>
-</nav>
+  <nav class="links" aria-label="Main"><a href="/about.html">About</a><a href="/features.html">Features</a><a href="/how-to-install.html">Install</a><a href="/faq.html">FAQ</a></nav>
+</div>
 
 <header class="hero">
   <div>
@@ -309,6 +316,7 @@
 
 <footer>
   <div>© <span id="yr"></span> Zanebot · <a href="https://zanebot.online/">zanebot.online</a></div>
+  <div><a href="/about.html">About</a> · <a href="/features.html">Features</a> · <a href="/how-to-install.html">Install</a> · <a href="/troubleshooting.html">Help</a> · <a href="/download.html">Download</a> · <a href="/privacy.html">Privacy</a></div>
 </footer>
 
 <script>
@@ -318,23 +326,24 @@ var WORKER = 'https://vidro-license.shamarcassim05.workers.dev';
 var buttons = [document.getElementById('dl')];
 
 function startDownload(btn) {
-  var original = btn.textContent;
+  var lbl = btn.querySelector('span') || btn;
+  var original = lbl.textContent;
   btn.classList.add('loading');
-  btn.textContent = 'Starting…';
+  lbl.textContent = 'Starting…';
   fetch(WORKER + '/api/app-update?app=msbot')
     .then(function (r) { return r.json() })
     .then(function (d) {
       if (d && d.url) {
         location.href = d.url;
-        btn.textContent = original;
+        lbl.textContent = original;
       } else {
-        btn.textContent = 'Not available — try again';
+        lbl.textContent = 'Not available — try again';
       }
       btn.classList.remove('loading');
     })
     .catch(function () {
       btn.classList.remove('loading');
-      btn.textContent = 'Could not reach server';
+      lbl.textContent = 'Could not reach server';
     });
 }
 buttons.forEach(function (b) { b.addEventListener('click', function () { startDownload(b); }); });

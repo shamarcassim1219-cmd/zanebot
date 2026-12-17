@@ -11,3 +11,10 @@
 
 ## Pages
 - [Homepage](https://zanebot.online/): download link, features, install steps, FAQ
+- [Download](https://zanebot.online/download.html): latest official signed APK
+- [About](https://zanebot.online/about.html): what Zanebot is
+- [Features](https://zanebot.online/features.html): what the app offers
+- [How to install](https://zanebot.online/how-to-install.html): step-by-step APK install guide
+- [FAQ](https://zanebot.online/faq.html): common questions
+- [Troubleshooting](https://zanebot.online/troubleshooting.html): fixes for install and pairing problems
+- [Privacy](https://zanebot.online/privacy.html): privacy information
